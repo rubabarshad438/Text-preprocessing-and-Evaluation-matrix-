@@ -74,7 +74,3 @@ How to Run the Project
 4. Run all notebook cells in sequence
 
 
-Project Output
-
-- Cleaned and preprocessed movie reviews
-- Tr
